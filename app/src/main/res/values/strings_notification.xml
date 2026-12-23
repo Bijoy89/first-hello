@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notification_channel_name">Replies</string>
+    <string name="notification_channel_description">When someone replies to your message</string>
+    <string name="notification_me">You</string>
+</resources>
