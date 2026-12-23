@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="day_first">Today</string>
+    <string name="day_next">The next day</string>
+
+    <string name="reply_alert_title">Know when %1$s replies?</string>
+    <string name="reply_alert_body">We\'ll only notify you when someone writes to you.</string>
+    <string name="reply_alert_enable">Notify me</string>
+    <string name="reply_alert_decline">Not now</string>
+    <string name="reply_alert_enabled">Message sent. We\'ll notify you when %1$s replies.</string>
+    <string name="reply_alert_declined">Message sent. Check back later for %1$s\'s reply.</string>
+
+    <string name="demo_label">Demo control</string>
+    <string name="demo_skip_to_tomorrow">Skip to tomorrow</string>
+    <string name="action_restart">Restart demo</string>
+</resources>
