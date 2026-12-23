@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="suggestions_title">Say hello</string>
+    <string name="suggestions_body">Pick a person. Send the message as it is, or make it yours.</string>
+    <string name="status_active_now">active now</string>
+    <string name="status_active_today">active today</string>
+    <string name="person_detail">%1$s, %2$s</string>
+    <string name="action_back">Go back</string>
+</resources>
