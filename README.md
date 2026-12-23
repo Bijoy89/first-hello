@@ -4,7 +4,7 @@ A clickable Android prototype that helps a new messenger user start one real con
 
 ## Try it
 
-- **In the browser:** ADD_APPETIZE_LINK
+- **In the browser:** https://appetize.io/app/b_ac3bp7fxuqxllazqqbrtu3kywi
 - **On a phone:** download `app-debug.apk` from the [latest release](../../releases/latest)
 
 ## Flow
